@@ -17,9 +17,6 @@ logs/
 .vscode/
 .DS_Store
 
-# Configuracao local de ferramentas
-CLAUDE.md
-.claude/
 dbt/.user.yml
 
 # Dashboard gerado (publicado pelo GitHub Actions)
